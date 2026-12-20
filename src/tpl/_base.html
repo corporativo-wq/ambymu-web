@@ -49,7 +49,7 @@
   </defs>
 </svg>
 <div class="ticker" aria-hidden="true"><div class="ticker-track">
-{%- for _ in range(2) %}<span>Good coffee</span><span>Good food</span><span>Same energy</span><span>Brunch {{ HORA_CORTA }}</span><span>Calle 38</span><span>{BI:Matcha ceremonial|Ceremonial matcha}</span><span>{{ CERRADO_TXT[LANG] }}</span><span>{BI:Barra libre de café|Bottomless coffee}</span>{% endfor -%}
+{%- for _ in range(2) %}<span>Good coffee</span><span>Good food</span><span>Same energy</span><span>Brunch {{ HORA_CORTA }}</span><span>Calle 38</span><span>{BI:Matcha ceremonial|Ceremonial matcha}</span><span>{% if CERRADO_TXT[LANG] %}{{ CERRADO_TXT[LANG] }}{% else %}{BI:Abierto todos los días|Open every day}{% endif %}</span><span>{BI:Barra libre de café|Bottomless coffee}</span>{% endfor -%}
 </div></div>
 {% block body %}{% endblock %}
 <script src="/assets/site.js?v={{ V }}" defer></script>

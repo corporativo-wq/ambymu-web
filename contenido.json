@@ -68,7 +68,10 @@
           "08:00",
           "15:00"
         ],
-        "mar": null,
+        "mar": [
+          "08:00",
+          "15:00"
+        ],
         "mie": [
           "08:00",
           "15:00"
@@ -277,8 +280,8 @@
         "en": "Breakfast & brunch in Playa del Carmen | AM by Mu"
       },
       "description": {
-        "es": "Desayunos y brunch en Calle 38, Playa del Carmen: chilaquiles, pain perdu, burrata toast, matcha y café. 8:00–15:00, martes cerrado. Pet friendly.",
-        "en": "Breakfast and brunch on Calle 38, Playa del Carmen: chilaquiles, pain perdu, burrata toast, matcha and coffee. 8 am–3 pm, closed Tue. Pet friendly."
+        "es": "Desayunos y brunch en Calle 38, Playa del Carmen: chilaquiles, pain perdu, burrata toast, matcha y café. 8:00–15:00 todos los días. Pet friendly.",
+        "en": "Breakfast and brunch on Calle 38, Playa del Carmen: chilaquiles, pain perdu, burrata toast, matcha and coffee. 8 am–3 pm every day. Pet friendly."
       },
       "h1": {
         "es": "Desayunos, brunch y café en Playa del Carmen",
@@ -305,8 +308,8 @@
         "en": "Breakfast in Playa del Carmen, Calle 38 | AM by Mu"
       },
       "description": {
-        "es": "AM by Mu en Calle 38, Zazil-Ha: desayunos de 8:00 a 15:00, martes cerrado. Estacionamiento en la calle, pet friendly. Horario, cómo llegar y preguntas.",
-        "en": "AM by Mu on Calle 38, Zazil-Ha: breakfast 8 am–3 pm, closed Tuesday. Street parking, pet friendly. Hours, directions and FAQ."
+        "es": "AM by Mu en Calle 38, Zazil-Ha: desayunos de 8:00 a 15:00 todos los días. Estacionamiento en la calle, pet friendly. Horario, cómo llegar y preguntas.",
+        "en": "AM by Mu on Calle 38, Zazil-Ha: breakfast 8 am–3 pm every day. Street parking, pet friendly. Hours, directions and FAQ."
       },
       "h1": {
         "es": "AM by Mu Calle 38 · Desayunos en Playa del Carmen",
@@ -317,8 +320,8 @@
   },
   "textos": {
     "hero_lead": {
-      "es": "Barra de café y brunch en Playa del Carmen. Café de especialidad, matcha ceremonial y porciones generosas — todos los días de 8 a 3 (menos martes).",
-      "en": "Brunch & coffee bar in Playa del Carmen. Specialty coffee, ceremonial matcha and generous plates — every day 8 am to 3 pm (except Tuesdays)."
+      "es": "Barra de café y brunch en Playa del Carmen. Café de especialidad, matcha ceremonial y porciones generosas — todos los días de 8 a 3.",
+      "en": "Brunch & coffee bar in Playa del Carmen. Specialty coffee, ceremonial matcha and generous plates — every day 8 am to 3 pm."
     },
     "nosotros": {
       "es": "AM by Mu es la barra de café y brunch de la calle 38. Café de calidad, porciones generosas y un espacio relajado para arrancar el día: solo, con tu crew o después de correr.",
